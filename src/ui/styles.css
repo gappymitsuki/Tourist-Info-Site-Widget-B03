@@ -1,0 +1,388 @@
+/**
+ * Gappy Tourist Info Widget Styles
+ * Gappy観光情報ウィジェットのスタイル
+ *
+ * All styles are scoped under .gappy-tourist-info-widget to avoid conflicts
+ * すべてのスタイルは .gappy-tourist-info-widget でスコープ化され、競合を回避します
+ */
+
+/* === Root Container === */
+.gappy-tourist-info-widget {
+  --gappy-primary: #2563eb;
+  --gappy-primary-hover: #1d4ed8;
+  --gappy-bg: #ffffff;
+  --gappy-bg-secondary: #f9fafb;
+  --gappy-border: #e5e7eb;
+  --gappy-text: #111827;
+  --gappy-text-secondary: #6b7280;
+  --gappy-success: #10b981;
+  --gappy-radius: 8px;
+  --gappy-shadow: 0 1px 3px rgba(0, 0, 0, 0.1), 0 1px 2px rgba(0, 0, 0, 0.06);
+  --gappy-shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color: var(--gappy-text);
+  background-color: var(--gappy-bg);
+  border-radius: var(--gappy-radius);
+  box-shadow: var(--gappy-shadow-lg);
+  padding: 24px;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.gappy-tourist-info-widget *,
+.gappy-tourist-info-widget *::before,
+.gappy-tourist-info-widget *::after {
+  box-sizing: border-box;
+}
+
+/* === Dark Theme === */
+.gappy-tourist-info-widget--dark {
+  --gappy-primary: #3b82f6;
+  --gappy-primary-hover: #60a5fa;
+  --gappy-bg: #1f2937;
+  --gappy-bg-secondary: #111827;
+  --gappy-border: #374151;
+  --gappy-text: #f9fafb;
+  --gappy-text-secondary: #9ca3af;
+  --gappy-success: #34d399;
+}
+
+/* === Header Section === */
+.gappy-widget-header {
+  margin-bottom: 24px;
+  border-bottom: 2px solid var(--gappy-border);
+  padding-bottom: 16px;
+}
+
+.gappy-widget-title {
+  margin: 0 0 8px 0;
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--gappy-text);
+  line-height: 1.3;
+}
+
+.gappy-widget-subtitle {
+  margin: 0 0 12px 0;
+  font-size: 13px;
+  color: var(--gappy-text-secondary);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.gappy-widget-description {
+  margin: 0;
+  font-size: 16px;
+  color: var(--gappy-text-secondary);
+  line-height: 1.5;
+}
+
+/* === Filters Section === */
+.gappy-widget-filters {
+  background-color: var(--gappy-bg-secondary);
+  border-radius: var(--gappy-radius);
+  padding: 20px;
+  margin-bottom: 24px;
+  border: 1px solid var(--gappy-border);
+}
+
+.gappy-filter-group {
+  margin-bottom: 16px;
+}
+
+.gappy-filter-group:last-of-type {
+  margin-bottom: 0;
+}
+
+.gappy-filter-label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--gappy-text);
+  margin-bottom: 8px;
+}
+
+.gappy-filter-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.gappy-filter-btn {
+  background-color: var(--gappy-bg);
+  border: 1px solid var(--gappy-border);
+  border-radius: 6px;
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--gappy-text);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-family: inherit;
+}
+
+.gappy-filter-btn:hover {
+  border-color: var(--gappy-primary);
+  background-color: var(--gappy-bg-secondary);
+}
+
+.gappy-filter-btn--active {
+  background-color: var(--gappy-primary);
+  border-color: var(--gappy-primary);
+  color: white;
+}
+
+.gappy-filter-btn--active:hover {
+  background-color: var(--gappy-primary-hover);
+}
+
+.gappy-filter-toggles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 8px;
+}
+
+.gappy-filter-toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: var(--gappy-text);
+  cursor: pointer;
+  user-select: none;
+}
+
+.gappy-filter-toggle input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+  accent-color: var(--gappy-primary);
+}
+
+/* === Activities List === */
+.gappy-activities-container {
+  margin-bottom: 20px;
+}
+
+.gappy-activities-list {
+  display: grid;
+  gap: 16px;
+}
+
+/* === Activity Card === */
+.gappy-activity-card {
+  background-color: var(--gappy-bg-secondary);
+  border: 1px solid var(--gappy-border);
+  border-radius: var(--gappy-radius);
+  padding: 20px;
+  transition: all 0.2s ease;
+}
+
+.gappy-activity-card:hover {
+  box-shadow: var(--gappy-shadow-lg);
+  border-color: var(--gappy-primary);
+  transform: translateY(-2px);
+}
+
+.gappy-activity-title {
+  margin: 0 0 8px 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--gappy-text);
+  line-height: 1.4;
+}
+
+.gappy-activity-description {
+  margin: 0 0 12px 0;
+  font-size: 14px;
+  color: var(--gappy-text-secondary);
+  line-height: 1.6;
+}
+
+.gappy-activity-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.gappy-activity-meta strong {
+  color: var(--gappy-text);
+  font-weight: 600;
+}
+
+.gappy-activity-duration {
+  color: var(--gappy-text-secondary);
+}
+
+.gappy-activity-cost {
+  color: var(--gappy-text-secondary);
+}
+
+.gappy-activity-cost--free {
+  color: var(--gappy-success);
+  font-weight: 600;
+}
+
+.gappy-activity-area {
+  font-size: 13px;
+  color: var(--gappy-text-secondary);
+  margin-bottom: 12px;
+  padding: 8px 0;
+  border-top: 1px solid var(--gappy-border);
+}
+
+.gappy-activity-area strong {
+  color: var(--gappy-text);
+  font-weight: 600;
+}
+
+.gappy-activity-goodfor {
+  margin-top: 8px;
+  font-size: 13px;
+}
+
+.gappy-activity-goodfor strong {
+  color: var(--gappy-text);
+  font-weight: 600;
+  display: block;
+  margin-bottom: 6px;
+}
+
+.gappy-activity-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.gappy-activity-tag {
+  background-color: var(--gappy-bg);
+  border: 1px solid var(--gappy-border);
+  border-radius: 4px;
+  padding: 4px 10px;
+  font-size: 12px;
+  color: var(--gappy-text-secondary);
+  font-weight: 500;
+}
+
+/* === Empty State === */
+.gappy-widget-empty {
+  text-align: center;
+  padding: 48px 24px;
+  background-color: var(--gappy-bg-secondary);
+  border-radius: var(--gappy-radius);
+  border: 1px dashed var(--gappy-border);
+}
+
+.gappy-widget-empty h3 {
+  margin: 0 0 12px 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--gappy-text);
+}
+
+.gappy-widget-empty p {
+  margin: 0;
+  font-size: 14px;
+  color: var(--gappy-text-secondary);
+  line-height: 1.6;
+}
+
+/* === Error State === */
+.gappy-widget-error {
+  text-align: center;
+  padding: 48px 24px;
+  background-color: #fef2f2;
+  border-radius: var(--gappy-radius);
+  border: 1px solid #fecaca;
+}
+
+.gappy-tourist-info-widget--dark .gappy-widget-error {
+  background-color: #7f1d1d;
+  border-color: #991b1b;
+}
+
+.gappy-widget-error h3 {
+  margin: 0 0 12px 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #991b1b;
+}
+
+.gappy-tourist-info-widget--dark .gappy-widget-error h3 {
+  color: #fecaca;
+}
+
+.gappy-widget-error p {
+  margin: 0;
+  font-size: 14px;
+  color: #7f1d1d;
+  line-height: 1.6;
+}
+
+.gappy-tourist-info-widget--dark .gappy-widget-error p {
+  color: #fca5a5;
+}
+
+/* === Footer === */
+.gappy-widget-footer {
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid var(--gappy-border);
+  text-align: center;
+}
+
+.gappy-widget-footer p {
+  margin: 0;
+  font-size: 12px;
+  color: var(--gappy-text-secondary);
+  font-weight: 500;
+}
+
+/* === Responsive Design === */
+@media (max-width: 640px) {
+  .gappy-tourist-info-widget {
+    padding: 16px;
+  }
+
+  .gappy-widget-title {
+    font-size: 20px;
+  }
+
+  .gappy-widget-filters {
+    padding: 16px;
+  }
+
+  .gappy-filter-btn {
+    padding: 6px 12px;
+    font-size: 13px;
+  }
+
+  .gappy-activity-card {
+    padding: 16px;
+  }
+
+  .gappy-activity-title {
+    font-size: 16px;
+  }
+}
+
+/* === Print Styles === */
+@media print {
+  .gappy-tourist-info-widget {
+    box-shadow: none;
+    border: 1px solid #e5e7eb;
+  }
+
+  .gappy-widget-filters {
+    display: none;
+  }
+
+  .gappy-activity-card {
+    break-inside: avoid;
+  }
+}

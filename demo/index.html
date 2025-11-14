@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shibuya Official Tourist Information | 渋谷公式観光案内</title>
+  <style>
+    /* Demo page styling - represents a typical tourist information website */
+    /* デモページスタイリング - 一般的な観光案内サイトを表現 */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background-color: #f9fafb;
+      color: #111827;
+      line-height: 1.6;
+    }
+
+    .site-header {
+      background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+      color: white;
+      padding: 32px 20px;
+      text-align: center;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .site-header h1 {
+      font-size: 32px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .site-header p {
+      font-size: 16px;
+      opacity: 0.95;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+
+    .intro-section {
+      background: white;
+      border-radius: 12px;
+      padding: 32px;
+      margin-bottom: 40px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    }
+
+    .intro-section h2 {
+      font-size: 24px;
+      color: #111827;
+      margin-bottom: 16px;
+    }
+
+    .intro-section p {
+      color: #6b7280;
+      font-size: 16px;
+      margin-bottom: 12px;
+    }
+
+    .widget-section {
+      background: white;
+      border-radius: 12px;
+      padding: 32px;
+      margin-bottom: 40px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    }
+
+    .widget-section h2 {
+      font-size: 24px;
+      color: #111827;
+      margin-bottom: 8px;
+    }
+
+    .widget-section .subtitle {
+      font-size: 14px;
+      color: #6b7280;
+      margin-bottom: 24px;
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+      margin-bottom: 40px;
+    }
+
+    .info-card {
+      background: white;
+      border-radius: 12px;
+      padding: 24px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .info-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    }
+
+    .info-card h3 {
+      font-size: 18px;
+      color: #2563eb;
+      margin-bottom: 12px;
+    }
+
+    .info-card p {
+      font-size: 14px;
+      color: #6b7280;
+    }
+
+    .demo-note {
+      background: #fef3c7;
+      border: 1px solid #fbbf24;
+      border-radius: 8px;
+      padding: 16px;
+      margin-bottom: 24px;
+    }
+
+    .demo-note p {
+      font-size: 14px;
+      color: #92400e;
+      margin: 0;
+    }
+
+    .demo-note strong {
+      color: #78350f;
+    }
+
+    .site-footer {
+      background: #111827;
+      color: #9ca3af;
+      padding: 32px 20px;
+      text-align: center;
+      margin-top: 60px;
+    }
+
+    .site-footer p {
+      font-size: 14px;
+      margin: 4px 0;
+    }
+
+    @media (max-width: 768px) {
+      .site-header h1 {
+        font-size: 24px;
+      }
+
+      .container {
+        padding: 24px 16px;
+      }
+
+      .intro-section,
+      .widget-section {
+        padding: 24px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Site Header / サイトヘッダー -->
+  <header class="site-header">
+    <h1>🗼 Shibuya Official Tourist Information</h1>
+    <p>渋谷公式観光案内 | Discover the Best of Shibuya</p>
+  </header>
+
+  <div class="container">
+    <!-- Introduction Section / 紹介セクション -->
+    <section class="intro-section">
+      <h2>Welcome to Shibuya</h2>
+      <p>
+        Welcome to the official Shibuya tourist information site. Whether you're here for a day trip,
+        staying overnight, or exploring the area during a business trip, we're here to help you make
+        the most of your time in Shibuya.
+      </p>
+      <p>
+        渋谷公式観光案内サイトへようこそ。日帰り、宿泊、出張など、様々な滞在スタイルに合わせて
+        渋谷を最大限に楽しむためのお手伝いをいたします。
+      </p>
+    </section>
+
+    <!-- Quick Info Cards / クイック情報カード -->
+    <div class="info-grid">
+      <div class="info-card">
+        <h3>🚉 Access</h3>
+        <p>
+          Shibuya Station is one of Tokyo's major hubs, served by JR lines, Tokyo Metro,
+          and private railways. Easily accessible from anywhere in the city.
+        </p>
+      </div>
+      <div class="info-card">
+        <h3>🏪 Shopping</h3>
+        <p>
+          From department stores like Shibuya 109 to trendy boutiques in Cat Street,
+          Shibuya offers shopping for every taste and budget.
+        </p>
+      </div>
+      <div class="info-card">
+        <h3>🍜 Dining</h3>
+        <p>
+          Experience everything from traditional Japanese cuisine to international flavors.
+          Shibuya's food scene has something for everyone.
+        </p>
+      </div>
+      <div class="info-card">
+        <h3>🌸 Culture</h3>
+        <p>
+          Visit nearby Meiji Shrine, explore Harajuku's youth culture, or enjoy
+          contemporary art at local galleries.
+        </p>
+      </div>
+    </div>
+
+    <!-- Widget Section / ウィジェットセクション -->
+    <section class="widget-section">
+      <h2>Make the Most of Your Spare Time</h2>
+      <p class="subtitle">
+        スキマ時間を有効活用 | Personalized recommendations based on your stay
+      </p>
+
+      <!-- Demo note / デモ注記 -->
+      <div class="demo-note">
+        <p>
+          <strong>📌 Demo Note:</strong> This is a demonstration of the Gappy Tourist Info Widget.
+          In production, this widget would fetch real-time recommendations from Gappy's API based on
+          current conditions, user preferences, and live availability data.
+        </p>
+        <p style="margin-top: 8px;">
+          <strong>📌 デモ注記:</strong> これはGappy観光情報ウィジェットのデモです。
+          本番環境では、このウィジェットは現在の状況、ユーザー設定、リアルタイムの利用可能性データに基づいて、
+          GappyのAPIからリアルタイムのおすすめを取得します。
+        </p>
+      </div>
+
+      <!-- Widget Container / ウィジェットコンテナ -->
+      <!-- This is where the Gappy widget will be mounted -->
+      <!-- ここにGappyウィジェットがマウントされます -->
+      <div id="gappy-tourist-widget"></div>
+    </section>
+
+    <!-- Additional Info Section / 追加情報セクション -->
+    <section class="intro-section">
+      <h2>Need More Help?</h2>
+      <p>
+        Visit our physical tourist information center at Shibuya Station for maps, brochures,
+        and personalized assistance from our friendly staff.
+      </p>
+      <p>
+        <strong>Hours:</strong> 9:00 AM - 8:00 PM daily<br>
+        <strong>Location:</strong> Shibuya Station, Hachiko Exit, 2F<br>
+        <strong>Languages:</strong> English, Japanese, Chinese, Korean
+      </p>
+    </section>
+  </div>
+
+  <!-- Site Footer / サイトフッター -->
+  <footer class="site-footer">
+    <p>&copy; 2024 Shibuya Official Tourist Information. All rights reserved.</p>
+    <p>渋谷公式観光案内 | A demo site showcasing Gappy integration</p>
+  </footer>
+
+  <!--
+    ==========================================
+    GAPPY WIDGET INTEGRATION
+    ==========================================
+
+    This is all a tourist information website needs to add!
+    観光案内サイトが追加する必要があるのはこれだけです！
+  -->
+
+  <!-- Step 1: Include the widget styles and script -->
+  <!-- ステップ1: ウィジェットスタイルとスクリプトを読み込む -->
+  <link rel="stylesheet" href="../dist/style.css">
+  <script src="../dist/gappy-tourist-info-widget.js"></script>
+
+  <!-- Step 2: Mount the widget with configuration -->
+  <!-- ステップ2: 設定を含めてウィジェットをマウントする -->
+  <script>
+    // Wait for DOM to be ready
+    // DOMの準備が整うのを待つ
+    document.addEventListener("DOMContentLoaded", function () {
+      // Mount the Gappy widget
+      // Gappyウィジェットをマウント
+      GappyTouristInfoWidget.mount("#gappy-tourist-widget", {
+        // Site identification
+        // サイト識別
+        siteId: "shibuya-tourist-office",
+
+        // Location - Shibuya area
+        // 位置情報 - 渋谷エリア
+        areaCode: "shibuya",
+        lat: 35.6591,
+        lng: 139.7004,
+
+        // Visitor context - can be dynamically determined
+        // 訪問者コンテキスト - 動的に決定可能
+        stayType: "day_trip",           // day_trip, one_night, multi_night, business, family
+        travelerProfile: "family_with_kids", // solo, couple, friends, family_with_kids, senior
+
+        // Time available - in this example, 2 hours
+        // 利用可能時間 - この例では2時間
+        remainingHours: 2,
+
+        // Preferences
+        // 設定
+        includeFreeOptions: true,       // Prioritize free/low-cost options
+        maxWalkingMinutes: 20,          // Maximum 20 min walk
+
+        // UI configuration
+        // UI設定
+        theme: "light",                 // light or dark
+        maxActivities: 6,               // Show up to 6 activities
+        lang: "en"                      // en or ja
+      });
+
+      console.log("✅ Gappy Tourist Info Widget mounted successfully!");
+      console.log("✅ Gappy観光情報ウィジェットのマウントに成功しました！");
+    });
+  </script>
+
+  <!--
+    That's it! The widget is now embedded and functional.
+    これで完了！ウィジェットが埋め込まれ、機能しています。
+
+    In production:
+    本番環境では:
+    - The widget would fetch real data from Gappy's API
+    - ウィジェットはGappyのAPIから実際のデータを取得します
+    - You could dynamically determine stayType, location, etc. based on user input or session data
+    - ユーザー入力やセッションデータに基づいて、stayType、位置などを動的に決定できます
+  -->
+</body>
+</html>
